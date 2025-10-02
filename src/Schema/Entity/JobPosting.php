@@ -147,7 +147,7 @@ class JobPosting extends Thing
      *
      * @return $this
      */
-    public function setDatePosted(\DateTime $datePosted = null)
+    public function setDatePosted(?\DateTime $datePosted)
     {
         $this->datePosted = $datePosted;
 
@@ -243,7 +243,7 @@ class JobPosting extends Thing
      *
      * @return $this
      */
-    public function setHiringOrganization(Organization $hiringOrganization = null)
+    public function setHiringOrganization(? Organization $hiringOrganization)
     {
         $this->hiringOrganization = $hiringOrganization;
 
@@ -315,7 +315,7 @@ class JobPosting extends Thing
      *
      * @return $this
      */
-    public function setJobLocation(Place $jobLocation = null)
+    public function setJobLocation(? Place $jobLocation)
     {
         $this->jobLocation = $jobLocation;
 
